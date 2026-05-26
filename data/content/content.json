@@ -1,17 +1,199 @@
 {
-  "screen1": {
-    "question": "fgsd",
-    "answer": "sdfsd",
-    "firmNaming": "music"
-  },
-  "screen2": {
-    "question": "qwqw",
-    "answer": "wqq",
-    "firmNaming": "music"
-  },
-  "screen3": {
-    "question": "df",
-    "answer": "dsf",
-    "firmNaming": "music"
-  }
+  "quizName": "Om verdensrommet",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "Hva her den første raketten som tok mennesker til månen?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_rocket-launch-spaceship-mission-spacecraft-take-off-engine_49696683.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Space%20Shuttle%20Launch%20Countdown.mp3",
+      "answer": "Apollo 11",
+      "bgColor": "#000000",
+      "notes": "<h2>Apollo 11</h2><p>Dette var en amerikansk rome-kspedisjon, en del av Apollo-programmet, som sendte de første menneskene til månen. Oppskytingen fant sted fra John F. Kennedy Space Center 16. juli 1969, og landingsfartøyet landet på månen 20. juli klokken 20.17 UTC. Seks og en halv time senere, 21. juli 02.56 UTC, tok Neil Armstrong det første steg på månen. Ferden endte med landing i Stillehavet 24. juli.</p><p><br></p><p><strong>Ekspedisjonen</strong></p><p>Mannskapet på ekspedisjonen var Neil Armstrong, Edwin «Buzz» Aldrin og Michael Collins.[1] De ble skutt opp den 16. juli 1969, og oppskytingen ble sett av over 600 millioner TV-seere verden over, i tillegg til en million tilskuere som hadde samlet seg rundt oppskytningsbasen. På det raskeste skjøt Apollo 11 av gårde med en hastighet på 11 kilometer i sekundet, noe som tilsvarer ca. 40 000 km/t. Fire dager senere landet månelandingsfartøyet Eagle på månen, med Armstrong og Aldrin om bord. Bare disse to fikk muligheten til å gå på månen, mens Collins bemannet hoved-fartøyet Columbia, som gikk i bane rundt månen.</p>"
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "question": "Hvor lang tid bruker månen på å sirkle rundt jorden?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_spooky-full-moon-in-night-sky-with-creepy-atmosphere_72746301.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Blue%20Moon%20-%20%20Instrumental.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h2>Månenes omløp</h2><p>Månen bruker i gjennomsnitt 27,3 døgn på ett omløp rundt jorda i forhold til stjernene (siderisk måned). Sett fra jorda, fra nymåne til neste nymåne, tar det derimot ca. 29,5 døgn (synodisk måned), fordi jorda samtidig flytter seg i bane rundt sola. Månen bruker like lang tid på å rotere rundt sin egen akse.</p><p><br></p><p>Viktige detaljer om månens omløp:</p><p><br></p><ul><li>Bundet rotasjon: Dette fenomenet gjør at månen alltid vender samme side mot jorda.</li><li>Omløpstid (Siderisk): 27 døgn, 7 timer og 43 minutter (\\(27,32\\) døgn).</li><li>Månefaser (Synodisk): 29 døgn, 12 timer og 44 minutter (\\(29,53\\) døgn).</li><li>Avstand: Månen befinner seg i gjennomsnitt ca. \\(384\\,400\\) km fra jorda.</li></ul><p><br></p><p>Siden månen går i en elliptisk bane, varierer farten noe, men den bruker altså omtrent en måned på hele runden</p>",
+      "options": [
+        "32 timer",
+        "48 timer",
+        "27 timer"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "Hva kalles denne type galakse?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_cosmic-vortex-swirling-intensely-with-blazing-orange-and-red_74663098.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/ounds%20recorded%20in%20space.mp3",
+      "answer": "Spiralgalakse",
+      "bgColor": "#000000",
+      "notes": "<h2>En spiralgalakse</h2><p>Dette er en galakse som har en tynn skive av stjerner, gass og støv som danner en mer eller mindre kontinuerlig spiralform. De fleste spiralgalaksene har et tykkere og kuleformet sentrum.</p><p>De fleste spiralgalaksene har også større mengder av interstellar gass som kan gi opphav til nye generasjoner stjerner. Opphavet til spiralarmene kan være tetthetsbølger som forplanter seg gjennom galakseskiven.</p><p>Eksempel på kjente spiralgalakser i universet er Andromedagalaksen, Sombrerogalaksen og vår egen Melkeveien.</p><p><br></p><p>Eksempel på kjente spiralgalakser i universet er Andromedagalaksen, Sombrerogalaksen og vår egen Melkeveien.</p>"
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "question": "Hva heter den planeten som er nærmest solen?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Merkur.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Alien%20Spaceship%20UFO%20Sound.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h2>Merkur</h2><p>Dette er den innerste og minste[b] planeten i solsystemet og har en omløpstid rundt solen på 87,969 dager, altså omtrent 88 dager. Merkurs bane har den høyeste eksentrisiteten av alle planetene i solsystemet, og den har den minste aksehelningen. Den fullfører tre rotasjoner rundt egen akse for hvert andre omløp rundt solen.</p><p>Perihelpunktet av Merkurs bane preseserer med overskytende 43 buesekunder per århundre, et fenomen som ble forklart på 1900-tallet av Albert Einsteins generelle relativitetsteori.</p>",
+      "options": [
+        "Jupiter",
+        "Merkur",
+        "Venus"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple",
+      "question": "Hvor mange stjerner er det i melkeveien?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Melkeveien.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h2>Melkeveien</h2><p>Det er et svimlende antall stjerner i Melkeveien, og forskerne har ikke et helt nøyaktig tall fordi det er umulig å telle hver enkelt. De fleste astronomer anslår imidlertid at det finnes et sted mellom 100 og 400 milliarder stjerner i galaksen vår.</p><p><br></p><p>Her er noen punkter som setter dette enorme tallet i perspektiv:</p><p><br></p><p>Vår egen sol: Solen er bare én av disse mange milliardene. Den befinner seg i en av de ytre armene til Melkeveien.</p><p><br></p><p>Vanskelig å se: Selv om det er hundrevis av milliarder stjerner, kan vi bare se noen få tusen av dem med det blotte øye fra jorden. Resten er for langt unna eller skjult bak store skyer av støv og gass.</p><p><br></p><p>Størrelsen på galaksen: Melkeveien er formet som en flat spiral (som en diskos). Den er så stor at det tar lyset 100 000 år å reise fra den ene siden til den andre.</p><p><br></p><p>Mange planeter: Forskning tyder på at nesten hver eneste av disse stjernene har minst én planet som går i bane rundt seg. Det betyr at det sannsynligvis finnes hundrevis av milliarder av planeter der ute også!</p>",
+      "options": [
+        "Mer enn 100 mrd?",
+        "Mer enn 200 mrd",
+        "Mer enn 400 mrd"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "Hvem var det første mennesket som utførte romvandring?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Cosmonaut.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/ounds%20recorded%20in%20space.mp3",
+      "answer": "Kosmonauten Aleksej Leonov",
+      "bgColor": "#000000",
+      "notes": "<h2>Romvandring</h2><p>Den aller første som forlot romskipet sitt og svevde fritt i verdensrommet bare beskyttet av en romdrakt, var den sovjetiske kosmonauten Aleksej Leonov.</p><p><br></p><p>Dette skjedde den 18. mars 1965, altså fire år etter den første romreisen.</p><p><br></p><p>En dramatisk hendelse</p><p>Selv om det så fredelig ut på bildene, var denne første romvandringen veldig spennende og nesten farlig:</p><p><br></p><p>Tid ute: Leonov var utenfor romskipet i ca. 12 minutter. Han var festet til skipet med en sikkerhetsline.</p><p><br></p><p>Drakten blåste seg opp: På grunn av trykkforskjellen i verdensrommet, blåste romdrakten hans seg opp som en ballong. Den ble så stiv at han nesten ikke klarte å bevege seg eller komme seg inn i den trange luken igjen.</p><p><br></p><p>Løsningen: Han måtte slippe ut litt luft fra drakten (noe som var risikabelt!) for å gjøre den myk nok til at han kom seg inn i varmen igjen.</p><p><br></p><p>Amerikanernes første:</p><p>Bare noen måneder senere, i juni 1965, ble Ed White den første amerikaneren til å gjøre det samme. Han likte seg så godt der ute i det vektløse rommet at han nektet å gå inn igjen med det samme da han fikk ordren!</p>"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "Hva heter den største stjernen i vårt solssyetem?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Big%20star.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Det er solen",
+      "bgColor": "#000000",
+      "notes": "<p><img src=\"https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Solen.jpg\"></p><p><br></p><h2>Solen – Vår kilde til liv</h2><p>Solen er selve hjertet i tilværelsen vår. Uten dens varme og lys ville det ikke vært blomster, dyr eller mennesker her på jorden. Den har brent i milliarder av år og vil fortsette å lyse opp dagene våre i lang tid fremover.</p><p><br></p><p>Sola er en glødende kule av gass uten skarpt avgrenset fast overflate. Den er den nærmeste stjernen til Jorda, og i størrelse og masse er den en forholdsvis gjennomsnittlig stjerne i Melkeveisystemet. I volum tilsvarer den over én million jordkloder.</p><p><br></p><p>Sola er sentrum i vårt solsystem, og planeter, dvergplaneter og en rekke mindre himmellegemer går i bane rundt den. På samme måte har de aller fleste stjerner i universet planeter i bane rundt seg. Det er veldig mange stjerner i vår galakse som er mindre enn Sola, og færre som er større. Den gjennomsnittlige massen til stjerner i vår galakse er sannsynligvis mindre enn en halv solmasse.</p><p><br></p><p>Sola stråler ved energi som blir til ved fusjon av hydrogen til helium i dens indre kjerne. Den er 4,5 milliarder år gammel og har forbrukt nær halvparten av sin tilgjengelige energi. Solas synlige overflate stråler ved en temperatur på nær 5500 grader celsius.</p><p><br></p><p>Strålingen fra Sola er grunnlaget for alt liv på Jorda. Energikilder vi utnytter på Jorda, er kull, olje og gass som stammer fra tidligere planter og biologisk liv. Sola styrer vannets kretsløp av fordampning, nedbør og avrenning, som utgjør en vesentlig andel av dagens kraftproduksjon. Solas og Månens skiftende retninger på himmelen medfører varierende tyngdekrefter på jordoverflaten og skaper flo og fjære som fører til strømmer i havet. Solas betydning er i denne sammenheng nær en tredel av Månens. Vannturbiner i havstrømmene benyttes til produksjon av elektrisk kraft. Kjerneenergi og varmestråling fra Jordas indre kjerne (geotermisk energi) er uavhengig av Sola.</p><p><br></p><p>Vi kan lære mye om stjernene fra Sola, siden den er så nær oss at vi kan se strukturer på overflaten og atmosfæren. Avstanden mellom Sola og Jorda er omtrent 150 000 000 kilometer, og lyset fra den bruker 8 minutter og 20 sekunder på veien til oss.</p>"
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "question": "Hva heter den største planeten i vårt solsystem?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_crimson-skies-a-planet-glows-beneath-a-fiery-sky-its_51045419.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h2>Jupiter</h2><p>Dette er den femte planeten regnet fra Sola, og den største planeten i solsystemet. Den er i likhet med Saturn, Uranus og Neptun en gassplanet.</p><p><br></p><p>Jupiters masse er vel dobbelt så stor som massen til alle de andre planetene i solsystemet til sammen, men den har knapt en tusendel av Solas masse.</p><p><br></p><p>Den er den mest lyssterke planeten på himmelen etter Venus. Det mest karakteristiske trekket ved Jupiter er Den store røde flekken, som er en storm større enn Jorda som har pågått i flere hundre år.</p><p><br></p><p>Jupiter har 79 kjente måner og en ring.</p>",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mars"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "Dette er en blå stjerne. Hvorfor er den blå?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Blue%20star.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Fordi de er mye varmere enn vanlige stjerner",
+      "bgColor": "#000000",
+      "notes": "<h2>Blå stjerner</h2><p>I verdensrommet er blå stjerner de virkelige «rockestjernene». De lever hardt, lyser kraftig og dør unge</p><p>Ekstrem varme: Blåfargen forteller oss at stjernen er ekstremt varm.</p><p>Mens vår egen sol er gulhvit og har en overflatetemperatur på ca. 5800 grader, kan en blå stjerne være over 50.000 grader.</p><p>Massive og lyssterke: De er ofte mange ganger større og tyngre enn sola. Fordi de er så varme, sender de ut enorme mengder energi (luminositet).</p><p>Kort levetid: Fordi de «brenner» drivstoffet sitt (hydrogen) i et vanvittig tempo for å motvirke sitt eget enorme tyngdepunkt, lever de bare i noen få millioner år. Til sammenligning vil sola leve i ca. 10 milliarder år.</p><p>Eksempel: Stjernen Rigel i stjernebildet Orion er en kjent blå superkjempe.</p>"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "Hvor mange galakser er det i verdensrommet?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_explore-deep-space-with-a-journey-through-stunning-galaxies_68099645.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Mellom 200 milliarder og 2 billioner",
+      "bgColor": "#000000",
+      "notes": "<h2>Det er trolig 2 billioner</h2><p>Det korte svaret er at det finnes et sted mellom 200 milliarder og 2 billioner galakser i det observerbare universet.</p><p><br></p><p>Tallet avhenger av hvordan man regner og hvor små galakser man inkluderer i tellingen. Her er en oversikt over hvorfor anslagene varierer så mye:</p><p><br></p><p>To ulike anslag</p><p>Det konservative anslaget (ca. 200 milliarder): Dette tallet er basert på det vi faktisk kan se med teleskoper som Hubble. Det tar utgangspunkt i lyssterke, store galakser.</p><p><br></p><p>Det utvidede anslaget (ca. 2 billioner): En stor studie ledet av Christopher Conselice i 2016 konkluderte med at det finnes ti ganger flere galakser enn tidligere antatt. Mange av disse er små, lyssvake dverggalakser som i dag er for langt unna eller for mørke til at vi kan se dem direkte.</p><p><br></p><p>Hvorfor er det så vanskelig å telle?</p><p>Det er flere utfordringer som gjør at astronomer ikke kan gi ett eksakt svar:</p><p><br></p><p>Det observerbare universet: Vi kan bare se den delen av universet hvor lyset har rukket å nå frem til oss i løpet av de 13,8 milliarder årene universet har eksistert. Det som ligger utenfor denne \"horisonten\", vet vi ingenting om – universet kan i teorien være uendelig.</p><p><br></p><p>Små og fjerne galakser: Mange galakser i det tidlige universet var små og klumpete. Over tid har disse kollidert og smeltet sammen til de store galaksene vi ser i dag (som vår egen Melkevei).</p><p><br></p><p>Teknologiske begrensninger: Med det nye James Webb-teleskopet (JWST) ser vi nå dypere og tydeligere enn noen gang før, noe som stadig gir oss mer nøyaktige data om de aller eldste galaksene.</p><p><br></p><p>Visste du?</p><p>Hvis det finnes 2 billioner galakser, og hver galakse har i snitt 100 milliarder stjerner, betyr det at det er flere stjerner i universet enn det er sandkorn på alle jordens strender til sammen.</p>"
+    },
+    {
+      "id": 11,
+      "type": "bit",
+      "question": "Dette er overflaten på planeten Mars. Hva kalles denne planeten?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Mars%20overflate.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Den røde planet",
+      "bgColor": "#000000",
+      "notes": "<h2>Planeten Mars</h2><p>Mars, ofte kalt «den røde planeten», er den fjerde planeten fra solen og vår nærmeste nabo utover i solsystemet. Den har fascinert oss i århundrer, både på grunn av sin spesielle farge og fordi det er den planeten i solsystemet som ligner mest på jorden.</p><p>Her er de viktigste faktaene om Mars:</p><p><br></p><h3>1. Hvorfor er den rød?</h3><p>Den karakteristiske fargen skyldes <strong>jernoksid</strong> – altså rust. Mars-overflaten er dekket av finkornet støv som inneholder mye jern. Når dette reagerer med små mengder oksygen, ruster planeten bokstavelig talt</p><p>.</p><h3>2. Geografi og ekstreme landemerker</h3><p>Selv om Mars bare er omtrent halvparten så stor som jorden, har den natur-formasjoner som setter våre egne i skyggen:</p><ul><li><strong>Olympus Mons:</strong> Solsystemets største vulkan. Den er ca. 25 km høy, noe som er nesten tre ganger høyere enn Mount Everest.</li><li><strong>Valles Marineris:</strong> Et gigantisk dalføre (canyon) som er over 4000 km langt. Hvis det lå på jorden, ville det strukket seg over hele USA.</li></ul><h3><br></h3><h3>3. Atmosfære og klima</h3><p>Mars er et tøft sted å oppholde seg:</p><ul><li><strong>Tynn luft:</strong> Atmosfæren består av 95 % karbondioksid og er veldig tynn (under 1 % av jordens trykk). Du kunne ikke pustet der uten romdrakt.</li><li><strong>Kulde:</strong> Gjennomsnittstemperaturen er rundt <strong>–62 °C</strong>. På polene kan det bli så kaldt som –140 °C.</li><li><strong>Vann:</strong> Vi vet at det finnes vann på Mars, men stort sett som is ved polene eller under bakken. Lavt trykk gjør at flytende vann på overflaten ville fordampet nesten umiddelbart.</li></ul><h3><br></h3><h3>4. Jakten på liv</h3><p>Astronomer er spesielt interessert i Mars fordi vi ser spor etter eldgamle elveleier og innsjøer. Dette betyr at Mars en gang i tiden var varmere og våtere – og kanskje beboelig for mikroorganismer. Roboter som <em>Perseverance</em> og <em>Curiosity</em> kjører rundt på overflaten akkurat nå for å lete etter tegn på tidligere liv.</p>",
+      "bitSize": "4",
+      "bitRemovalDuration": "48"
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "Hva er et annet navn på stjerneskudd?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Star%20Shoot.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Det er i vitenskapen kjent som en meteor",
+      "bgColor": "#000000",
+      "notes": "<h2>Et stjerneskudd</h2><p>Dette er, til tross for navnet, ikke en stjerne som faller. Det er faktisk et lite stykke romstøv eller en stein som brenner opp i møte med jordens atmosfære.</p><p>Her er de tekniske detaljene bak dette lysshowet:</p><h3>Hva er det egentlig?</h3><p>Det vi kaller et stjerneskudd, er i vitenskapen kjent som en <strong>meteor</strong>. Det starter som en <strong>meteoroide</strong> – små partikler fra verdensrommet som kan variere i størrelse fra et sandkorn til en liten rullestein.</p><p>Når denne meteoroiden treffer jordens atmosfære, skjer følgende:</p><ol><li><strong>Høy fart:</strong> Den kommer susende i en fart på mellom 11 og 72 kilometer i sekundet.</li><li><strong>Friksjon:</strong> Møtet med luften skaper enorm friksjon og kompresjon.</li><li><strong>Glød:</strong> Luften rundt objektet blir så varm at den begynner å lyse (ionisering). Det er denne lysende gass-halen vi ser fra bakken.</li></ol><h3>Meteor, meteoroide eller meteoritt?</h3><p>Navnet endrer seg avhengig av hvor objektet befinner seg:</p><ul><li><strong>Meteoroide:</strong> Når den svever fritt i verdensrommet.</li><li><strong>Meteor (Stjerneskudd):</strong> Når den går gjennom atmosfæren og lager en lysstripe.</li><li><strong>Meteoritt:</strong> Hvis objektet er stort nok til å ikke brenne opp helt, og faktisk lander på bakken.</li></ul><h3>Meteorsvermer</h3><p>Noen ganger kan du se mange stjerneskudd på kort tid. Dette kalles en <strong>meteorsverm</strong>. Det skjer når jorden passerer gjennom \"støvskyen\" som ligger igjen etter halen til en komet.</p><p>De mest kjente svermerne er:</p><ul><li><strong>Perseidene:</strong> Rundt 12. august (ofte de mest lyssterke).</li><li><strong>Geminidene:</strong> Rundt 14. desember (kjent for å ha mange stjerneskudd i timen).</li></ul><h3>Hvor høyt oppe er de?</h3><p>De fleste stjerneskudd brenner opp i en høyde på mellom <strong>75 og 100 kilometer</strong> over bakken. Det betyr at selv om det ser ut som om de \"faller ned i skogen\" rett i nærheten, er de i virkeligheten ekstremt høyt oppe.</p>"
+    },
+    {
+      "id": 13,
+      "type": "multiple",
+      "question": "Hvor mange ganger kan lyset gå rundt jorden på ett sekund?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Lyset.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h3>Lyset den universelle fartsgrensen</h3><p>I vakuum (tomt rom) beveger lyset seg med en konstant hastighet på nøyaktig <strong>299 792 458 meter i sekundet</strong>. I dagligtalen runder vi dette ofte av til <strong>300 000 km/s</strong>.</p><p>Ingenting med masse kan bevege seg like fort som lyset.</p><p>Jo nærmere et objekt kommer lysets hastighet, jo mer energi kreves det for å øke farten ytterligere, fordi objektets relativistiske masse øker.</p><h3><br></h3><h3>Lysår: En måleenhet for avstand</h3><p>Siden universet er så enormt, bruker astronomer lysets hastighet til å måle avstand. Et <strong>lysår</strong> er den distansen lyset tilbakelegger i løpet av ett år (ca. 9,46 billioner kilometer).</p><p><br></p><p>Når vi ser på stjernehimmelen, ser vi egentlig bakover i tid:</p><p><strong>Månen:</strong> Lyset bruker ca. <strong>1,3 sekunder</strong> på å nå oss.</p><p><strong>Solen:</strong> Lyset bruker ca. <strong>8 minutter og 20 sekunder</strong>. Hvis solen sluknet akkurat nå, ville vi ikke merket det før om over åtte minutter.</p><p><strong>Proxima Centauri (nærmeste stjerne):</strong> Lyset bruker <strong>4,2 år</strong></p><p><br></p><p>Hvis vi tar utgangspunkt i lysets hastighet i vakuum (ca. 300.000 km/s) og jordas omkrets ved ekvator (som er omtrent 40\\ 075\\ km), kan vi regne det ut slik:</p><p>300.000\\ km/s \\div 40\\ 075\\ km \\approx 7,5</p><p><br></p><p>Det betyr at lyset kan gå <strong>omtrent 7,5 ganger rundt jorda på ett enkelt sekund.</strong>.</p>",
+      "options": [
+        "5,5 ganger",
+        "11,5 ganger",
+        "7,5 ganger"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "bit",
+      "question": "Hva kalles dette fartøyet?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/Moon%20landing.jpg",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Lunar Module - Månelandingsfartøy",
+      "bgColor": "#000000",
+      "notes": "<h2>Månelandingsfartøyet</h2><p>offisielt kalt <strong>Lunar Module (LM)</strong>, var den delen av Apollo-fartøyet som faktisk landet på månen og fraktet astronautene opp igjen til moderskipet.</p><p>Det var et unikt ingeniørverk, designet kun for bruk i verdensrommet. Siden det ikke finnes luftmotstand på månen, trengte det ikke å være strømlinjeformet, noe som ga det det karakteristiske, edderkoppaktige utseendet.</p><h3>Fartøyet besto av to hoveddeler:</h3><p><br></p><p><strong>Nedstigningsmodulen (Descent Stage):</strong></p><p>Dette var den nederste delen med fire landingsben.</p><p>Den inneholdt en kraftig rakettmotor som fungerte som brems for å lande mykt.</p><p>Den fungerte også som en «oppskytningsrampe» når astronautene skulle dra hjem, og ble stående igjen på månen.</p><p><br></p><p><strong>Oppstigningsmodulen (Ascent Stage):</strong></p><p>Dette var den øverste delen der de to astronautene oppholdt seg (veldig trangt, ingen seter – de sto oppreist).</p><p>Den hadde sin egen motor for å skyte astronautene opp fra måneoverflaten og tilbake til moderskipet som gikk i bane rundt månen.</p><h3><br></h3><h3>Noen raske fakta:</h3><p><strong>Vegger tynne som papir:</strong> For å spare vekt var veggene noen steder så tynne at en astronaut kunne ha stukket en skrutrekker rett gjennom dem.</p><p><strong>Gullfolie:</strong> Den metalliske folien på utsiden var ikke ekte gull, men lag med Kapton og aluminium som beskyttet mot ekstrem varme og kulde.</p><p><strong>Piloter:</strong> Mens én astronaut ble igjen i moderskipet (<em>Command Module</em>), fløy de to andre LM ned til overflaten.</p>",
+      "bitSize": "4",
+      "bitRemovalDuration": "192"
+    },
+    {
+      "id": 15,
+      "type": "multiple",
+      "question": "Hva består ringene rundt Saturn av?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_orbital-elegance-the-blue-ringed-planet-in-deep-space-loop_68023688.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "",
+      "bgColor": "#000000",
+      "notes": "<h2>Ringene rundt Saturn</h2><p>Dette er kanskje solsystemets mest imponerende syn. Selv om de ser ut som faste, flate plater på avstand, består de i virkeligheten av utallige milliarder av individuelle partikler.</p><p>Her er en oversikt over hva de faktisk består av og hvordan de er bygget opp:</p><h3>1. Materiale: Is og støv</h3><p>Det aller meste av ringene består av <strong>vann-is</strong> (omtrent 99,9 %). De resterende brøkdelene er støv og steinmateriale fra asteroider eller kometer.</p><ul><li><strong>Størrelse:</strong> Partiklene varierer voldsomt i størrelse. Noen er små som støvkorn eller snøfnugg, mens andre er store som hus. Enkelte \"blokker\" kan til og med være så store som fjell.</li><li><strong>Farge:</strong> Den hvite og beige fargen vi ser, skyldes at isen reflekterer sollyset veldig effektivt. Små mengder forurensning fra andre stoffer gir de ulike ringene nyanser av rosa, grått eller brunt.</li></ul><h3>2. Dimensjoner: Brede, men ekstremt tynne</h3><p>Ringene er enorme i utstrekning, men forbausende tynne:</p><ul><li><strong>Bredde:</strong> Hovedringene strekker seg ut til ca. <strong>280 000 kilometer</strong> fra planeten.</li><li><strong>Tykkelse:</strong> Til tross for bredden er de i gjennomsnitt bare <strong>10 til 100 meter tykke</strong>.</li></ul><blockquote>For å sette det i perspektiv: Hvis du laget en modell av Saturns ringer med et vanlig ark, ville arket vært altfor tykt i forhold til bredden!</blockquote><h3>3. Hvordan ble de til?</h3><p>Astronomer er ennå ikke helt sikre på ringenes opprinnelse, men de to mest populære teoriene er:</p><ol><li><strong>Måner som ble knust:</strong> En eller flere av Saturns tidligere måner kom for nær planeten og ble revet i stykker av dens enorme tyngdekrefter.</li><li><strong>Rester fra dannelsen:</strong> Materialet er rester som ble til overs da Saturn ble dannet for 4,5 milliarder år siden, men som aldri klarte å samle seg til en måne.</li></ol><h3>4. Ringene forsvinner sakte</h3><p>Nyere data fra romsonden <em>Cassini</em> viser at Saturns ringer faktisk er i ferd med å forsvinne. Tyngdekraften og magnetfeltet til Saturn drar ispartiklene ned mot planeten som et slags «is-regn». Astronomer anslår at ringene kan være helt borte om omtrent 100 millioner år – noe som i astronomisk sammenheng er veldig kort tid.</p><p>Visste du at Saturn ikke er den eneste planeten med ringer? Både Jupiter, Uranus og Neptun har ringer, men de er mye tynnere, mørkere og nesten umulige å se fra jorda.</p>",
+      "options": [
+        "Metallfragmenter",
+        "Vann og Is",
+        "Knuste meteorer"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "Hvor gammel er Jorden?",
+      "image": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/imageFiles/vecteezy_planet-earth-earth-rotation_41055869.mp4",
+      "audio": "https://bestefar-frontend.s3.eu-north-1.amazonaws.com/audioFiles/Soft%20Space%20Sound.mp3",
+      "answer": "Jorden er e 4,6 milliarder år",
+      "bgColor": "#000000",
+      "notes": "<h2>Jordens Dannelse</h2><p>Jorden ble dannet for omtrent <strong>4,54 milliarder år siden</strong>. Det var en voldsom og kaotisk prosess som startet i en gigantisk sky av gass og støv i verdensrommet.</p><p>Her er de viktigste stegene i jordens fødsel:</p><h3>1. Soltåken og solens fødsel</h3><p>Alt startet med en enorm sky av gass og støv, kalt en <strong>soltåke</strong>. På grunn av tyngdekraften begynte denne skyen å trekke seg sammen og rotere. I midten ble det så varmt og tett at solen ble tent.</p><p>Resten av materialet – støv, stein og gass – ble slynget ut i en flat skive som roterte rundt den unge solen. Dette kalles en protoplanetarisk skive.</p><h3>2. Akkresjon: Fra støv til planet</h3><p>Små støvpartikler i skiven begynte å kollidere og klistre seg sammen. Over millioner av år vokste disse små klumpene seg større og større:</p><ul><li>De ble til småstein, så til store klipper, og til slutt til <strong>planetesimaler</strong> (små \"forløpere\" til planeter).</li><li>Tyngdekraften til disse objektene ble etter hvert sterk nok til å trekke til seg enda mer materiale. Jorden \"støvsuget\" rett og slett sin egen bane for stein og rusk.</li></ul><h3>3. En flytende kule av lava</h3><p>I starten var jorden ekstremt varm. Varmen kom fra tre kilder:</p><ol><li>Stadige kollisjoner med andre store asteroider.</li><li>Et enormt trykk i kjernen.</li><li>Radioaktiv stråling.</li></ol><p>Dette gjorde at hele jorden i en periode var en flytende masse av magma (smeltet stein).</p><h3>4. Lagdeling (Differensiering)</h3><p>Mens jorden var flytende, skjedde noe avgjørende: De tyngste grunnstoffene (som <strong>jern</strong> og <strong>nikkel</strong>) sank inn mot midten og dannet jordens kjerne. De lettere stoffene (som silikater) fløt opp til overflaten og dannet mantelen og jordskorpen etter hvert som planeten kjølte seg ned.</p><h3>5. Månen blir til</h3><p>Astronomer mener at kort tid etter at jorden var dannet, ble den truffet av en annen planet på størrelse med Mars (kalt <strong>Theia</strong>). Dette gigantiske sammenstøtet slynget enorme mengder materiale ut i bane rundt jorden. Dette materialet samlet seg raskt og ble til månen.</p><h3>6. Atmosfære og hav</h3><p>Etter hvert som jorden kjølte seg ned, slapp vulkaner ut gasser som dannet en tidlig atmosfære (dog uten oksygen slik vi kjenner det). Vanndamp i atmosfæren kondenserte og falt ned som regn i millioner av år, noe som fylte opp de første havene.</p><p>Dette la grunnlaget for at de aller første livsformene kunne oppstå for over 3,5 milliarder år siden.</p>"
+    }
+  ]
 }
